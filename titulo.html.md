@@ -1,0 +1,5 @@
+|                                         |                                                    |                                         |                                                                                             |                                                                  |                           |
+|-----------------------------------------|----------------------------------------------------|-----------------------------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------|---------------------------|
+| [docentes y horarios](docentes.html.md) | [apuntes teóricos y bibliografía](apuntes.html.md) | [prácticas y tablas](practicas.html.md) | [programa](cms.dm.uba.ar/academico/programas/Probabilidades_y_Estadistica_para_Matematicos) | [régimen de aprobación y fechas de parciales](parciales.html.md) | [principal](home.html.md) |
+
+color="#800000"\>  variables aleatorias
